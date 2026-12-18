@@ -55,3 +55,10 @@ Backend features such as authentication, database integration, project matching,
 
 **Sangini Verma**  
 BTech ENTC | SIT Pune  
+
+## Local preview
+
+Run `python -m http.server 8000` in the project root and visit http://localhost:8000.
+The page uses `index.html`, `css/site.css` and `js/site.js`. The old page URL redirects to the homepage.
+
+The map is optional. In the deployment copy of `js/maps.js`, set `mapsKey` to a browser key restricted to the Maps JavaScript API and your allowed website origins. Keep the tracked value empty.
